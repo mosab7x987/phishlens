@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 license = { text = "MIT" }
-authors = [{ name = "Mosab Ammar Al Ahmed" }]
+authors = [{ name = "Mosab Al Ahmed" }]
 keywords = ["phishing", "url-analysis", "arabic", "security", "heuristics"]
 classifiers = [
     "Programming Language :: Python :: 3",
