@@ -182,4 +182,4 @@ tests/              73 unittest tests
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Mosab Ammar Al Ahmed.
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Mosab Al Ahmed.
