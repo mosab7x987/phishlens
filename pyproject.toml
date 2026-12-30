@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishlens"
+version = "1.0.0"
+description = "Arabic/English phishing URL and message analyzer: offline heuristics, 0-100 risk score with named evidence"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "Mosab Ammar Al Ahmed" }]
+keywords = ["phishing", "url-analysis", "arabic", "security", "heuristics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+]
+
+[project.scripts]
+phishlens = "phishlens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phishlens*"]
